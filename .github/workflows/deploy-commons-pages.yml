@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - app/frontend/commons.html
+      - app/frontend/commons/**
       - app/cli/assets/**
       - seeds/**
       - BEAST_mascot-removebg-preview.png
@@ -40,6 +41,12 @@ jobs:
           mkdir -p _site/beast-assets _site/commons-media _site/seeds/ui_runtime
 
           cp app/frontend/commons.html _site/index.html
+          mkdir -p _site/commons
+          for f in index.html style.css app.js trust.json feed.json; do
+            cp "app/frontend/commons/$f" "_site/commons/$f"
+          done
+          node --check _site/commons/app.js
+          node app/frontend/commons/verify-feed.cjs _site/commons
 
           if [ -d app/cli/assets ]; then
             cp -R app/cli/assets/. _site/beast-assets/
