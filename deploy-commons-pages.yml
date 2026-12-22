@@ -79,8 +79,7 @@ jobs:
           html = html.replace("'/beast-assets/", "'./beast-assets/")
           html = html.replace('"/commons-media/', '"./commons-media/')
           html = html.replace("'/commons-media/", "'./commons-media/")
-          html = html.replace('</head>', '  <meta name="beast-static-site" content="true">
-</head>', 1)
+          html = html.replace('</head>', '  <meta name="beast-static-site" content="true">\n</head>', 1)
           page.write_text(html, encoding='utf-8')
           PY
 
