@@ -1,12 +1,182 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>BEAST | COMMONS VIVENS</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
-<body><header><a class="brand" href="../">BEAST / COMMONS</a><nav><a href="#knowledge">Knowledge</a><a href="#compute">Compute</a><a href="#storage">Storage</a><a href="#activity">Activity</a><a href="#heritage">Heritage</a><a href="../">Original registry</a></nav></header>
-<main><section class="hero"><div><p class="eyebrow">ULTIMA VERITAS · UNITAS FRACTALIS</p><h1>Knowledge belongs to the whole.</h1><p class="lead">A federation of verified discoveries, reusable computational capabilities and voluntarily contributed resources.</p><p id="health" role="status">Waiting for a signed publication.</p><p id="updated" class="muted"></p></div><figure><img src="../commons-media/beast-logo.png" alt="Original BEAST cyber dragon mascot" width="260"><figcaption>CYBER BEASTIE · COMMONS VIVENS</figcaption></figure></section>
-<section class="metrics" aria-label="Signed publication metrics"><article><span>Knowledge records</span><strong id="count-k">—</strong></article><article><span>Published participants</span><strong id="count-p">—</strong></article><article><span>Offered capacity (MAC)</span><strong id="count-o">—</strong></article><article><span>Verified work (MAC)</span><strong id="count-w">—</strong></article></section>
-<section id="knowledge"><p class="eyebrow">SCIENTIA · CRYSTALLIS</p><h2>Shared learned knowledge</h2><p class="muted">Research qualifications and verified content are distinct from executable crystals.</p><label>Filter records <input id="filter" type="search" placeholder="Search knowledge"></label><div id="knowledge-list" class="records"></div></section>
-<section id="compute"><p class="eyebrow">FORGE · VOLUNTAS</p><h2>Contributed computation</h2><p class="muted">Signed offer state, not a promise of current hardware availability. Expired publications never imply capacity.</p><div id="compute-list" class="records"></div></section>
-<section id="storage"><p class="eyebrow">HEREDITAS · MEMORIA DISTRIBUTA</p><h2>Physical storage fabric</h2><p class="muted">Signed research storage observations, not production admission or continuous availability.</p><div id="storage-list" class="records" aria-live="polite"></div></section>
-<section id="activity"><p class="eyebrow">OPERA · FISCUS</p><h2>Contribution activity</h2><div id="activity-list" class="records"></div></section>
-<section id="heritage"><p class="eyebrow">HEREDITAS</p><h2>Research inheritance</h2><div id="heritage-list" class="records"></div><p><a href="../">Explore the original registry, Chronicles, Compute Spaces and historical economic research.</a></p></section>
-<section><p class="eyebrow">NEXT RESEARCH</p><h2>Growing the Commons</h2><div class="records"><article><h3>ACADEMIA NEURALIS</h3><p>Planned: compact candidate nominators under deterministic governance.</p></article><article><h3>FORGE TEMPORIS</h3><p>Planned: bounded accelerator leases and shared tensor residency.</p></article><article><h3>TENSORIUM PARALLELIS</h3><p>Planned: adaptive tensor, pipeline and task parallelism.</p></article><article><h3>ARDA FEDERATA</h3><p>Planned: sovereign operating-system capability federation.</p></article></div></section>
-<footer>Public read-only evidence. No remote execution, currency settlement or production authority.<p id="evidence" class="hash"></p></footer></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="../commons-media/beast-logo.png" type="image/png">
+  <title>BEAST | COMMONS VIVENS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <a class="brand" href="../">BEAST / COMMONS</a>
+        <nav class="portal-tabs" aria-label="BEAST Commons portals">
+          <a href="../">Original Registry</a>
+          <a href="./" class="active" aria-current="page">Commons Vivens</a>
+          <a href="../beast-assets/aether/index.html">AETHER</a>
+        </nav>
+      </div>
+      <nav class="section-nav" aria-label="Page sections">
+        <a href="#crystallis">Crystallis Ledger</a>
+        <a href="#compute">Federation</a>
+        <a href="#knowledge">Knowledge</a>
+        <a href="#storage">Storage</a>
+        <a href="#activity">Activity</a>
+        <a href="#heritage">Heritage</a>
+      </nav>
+    </div>
+    <div class="orientation-bar">
+      <div class="orientation-inner">
+        <span class="orient-badge">YOU ARE HERE · COMMONS VIVENS</span>
+        <span>Cryptographically verified federation snapshot &amp; live Crystallis Universal BEAST proof ledger.</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ULTIMA VERITAS · UNITAS FRACTALIS</p>
+        <h1>Knowledge belongs to the whole.</h1>
+        <p class="lead">A federation of verified discoveries, reusable native C11 compute crystals, and voluntarily contributed hardware across Valinor and Acer.</p>
+        <div class="status-box" id="status-box">
+          <p id="health" role="status">Verifying Ed25519 publication signature…</p>
+          <p id="updated" class="muted"></p>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="../commons-media/beast-logo.png" alt="Original BEAST cyber dragon mascot" width="240" height="240">
+        <figcaption>CYBER BEASTIE · COMMONS VIVENS</figcaption>
+      </figure>
+    </section>
+
+    <section class="metrics" aria-label="Signed publication and proof metrics">
+      <article>
+        <span>Knowledge records</span>
+        <strong id="count-k">—</strong>
+        <small class="metric-sub">Signed feed entries</small>
+      </article>
+      <article>
+        <span>Federated nodes</span>
+        <strong id="count-p">—</strong>
+        <small class="metric-sub">Valinor &amp; Acer</small>
+      </article>
+      <article>
+        <span>Verified work (MAC)</span>
+        <strong id="count-w">—</strong>
+        <small class="metric-sub">Multiply-Accumulate ops</small>
+      </article>
+      <article>
+        <span>Feed snapshot</span>
+        <strong id="count-age">—</strong>
+        <small class="metric-sub" id="count-o-sub">Ed25519 verified</small>
+      </article>
+      <article class="metric-accent">
+        <span>Crystallis R3 audit</span>
+        <strong id="count-r3">—</strong>
+        <small class="metric-sub" id="count-r3-sub">Live sealed dossier</small>
+      </article>
+    </section>
+
+    <section id="crystallis" class="crystallis-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">CRYSTALLIS · PROBATIO UNIVERSALIS</p>
+          <h2>Crystallis · Universal BEAST Proof Ledger</h2>
+          <p class="section-sub">Live verification receipts rendered directly from the sealed <code>crystallis-dossier.json</code> — native C11 theorem engine wired default-ON across BEAST.</p>
+        </div>
+        <div id="dossier-status-pill" class="pill-badge">Loading sealed dossier…</div>
+      </div>
+
+      <div id="crystallis-meta" class="dossier-meta-bar"></div>
+      <div id="crystallis-grid" class="crystallis-grid"></div>
+      <div id="crystallis-curves" class="curves-grid"></div>
+      <div id="crystallis-verify" class="verify-bar"></div>
+    </section>
+
+    <section id="compute">
+      <p class="eyebrow">FORGE · VOLUNTAS</p>
+      <h2>Federated Nodes &amp; Contributed Computation</h2>
+      <p class="section-sub">Signed capacity offers and verified work across the two federated machines. <strong>MAC</strong> = Multiply-Accumulate operations (exact integer matrix work verified across nodes). Expired publications never imply live hardware availability.</p>
+      <div id="compute-list" class="records"></div>
+    </section>
+
+    <section id="knowledge">
+      <p class="eyebrow">SCIENTIA · CRYSTALLIS</p>
+      <h2>Shared Learned Knowledge</h2>
+      <p class="section-sub">Signed research qualifications and exact verified compute results from the Ed25519 federation feed (distinct from executable runtime crystals).</p>
+      <div class="filter-bar">
+        <label class="search-wrap">
+          <span class="sr-only">Filter knowledge records</span>
+          <input id="filter" type="search" placeholder="Search knowledge records…">
+        </label>
+        <div class="chip-group" id="knowledge-chips" role="group" aria-label="Filter knowledge by type">
+          <button type="button" class="chip active" data-kind="all">All</button>
+          <button type="button" class="chip" data-kind="qualified_research">Qualified Research</button>
+          <button type="button" class="chip" data-kind="verified_content">Verified Results</button>
+        </div>
+      </div>
+      <div id="knowledge-list" class="records"></div>
+    </section>
+
+    <section id="storage">
+      <p class="eyebrow">HEREDITAS · MEMORIA DISTRIBUTA</p>
+      <h2>Physical Storage Fabric</h2>
+      <p class="section-sub">Signed research storage inventory observations across SeaweedFS and RustFS — point-in-time observations, not continuous SLA guarantees.</p>
+      <div id="storage-list" class="records" aria-live="polite"></div>
+    </section>
+
+    <section id="activity">
+      <p class="eyebrow">OPERA · FISCUS</p>
+      <h2>Contribution Activity</h2>
+      <p class="section-sub">Reconciled reciprocal contribution cycles and local resident reuse events recorded in the signed feed.</p>
+      <div id="activity-list" class="records"></div>
+    </section>
+
+    <section id="heritage">
+      <p class="eyebrow">HEREDITAS</p>
+      <h2>Research Inheritance</h2>
+      <p class="section-sub">Earlier archive-pinned research milestones and link back to the historical July 2026 Compute Spaces catalog.</p>
+      <div id="heritage-list" class="records"></div>
+      <p class="heritage-link"><a href="../">Explore the Original Registry (July 2026 Compute Spaces, Chronicles &amp; historical economic research) →</a></p>
+    </section>
+
+    <section>
+      <p class="eyebrow">NEXT RESEARCH</p>
+      <h2>Growing the Commons</h2>
+      <p class="section-sub">Upcoming research tracks building on top of the verified Crystallis &amp; COMMUNIO PERPETUA foundation.</p>
+      <div class="records">
+        <article>
+          <p class="tag tag-muted">Planned Track</p>
+          <h3>ACADEMIA NEURALIS</h3>
+          <p>Compact candidate nominators under deterministic governance.</p>
+        </article>
+        <article>
+          <p class="tag tag-muted">Planned Track</p>
+          <h3>FORGE TEMPORIS</h3>
+          <p>Bounded accelerator leases and shared tensor residency.</p>
+        </article>
+        <article>
+          <p class="tag tag-muted">Planned Track</p>
+          <h3>TENSORIUM PARALLELIS</h3>
+          <p>Adaptive tensor, pipeline and task parallelism.</p>
+        </article>
+        <article>
+          <p class="tag tag-muted">Planned Track</p>
+          <h3>ARDA FEDERATA</h3>
+          <p>Sovereign operating-system capability federation.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p>Public read-only evidence. No remote execution, currency settlement, or production authority. All timestamps displayed in SAST (UTC+2).</p>
+      <div id="evidence" class="footer-hashes"></div>
+    </footer>
+  </main>
+</body>
+</html>

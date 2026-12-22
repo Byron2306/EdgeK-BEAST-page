@@ -1,0 +1,240 @@
+{
+  "cross_process_survival": {
+    "cross_restart_hit": true,
+    "distinct_processes": true,
+    "epoch_invalidation_passed": true,
+    "generation_invalidation_passed": true,
+    "lib_sha_invalidation_passed": true,
+    "reason": "MEMORIA_IMMORTALIS_HIT",
+    "restart_reuse_ns": 376140,
+    "sha_exact_match": true,
+    "subprocess_a_pid": 705729,
+    "subprocess_b_pid": 705737
+  },
+  "default_flag": "ON",
+  "empirical_n_min_95lcb": 2,
+  "fallback_rate": 0.0,
+  "generated_at_utc": "2026-12-22T06:54:52Z",
+  "git_commit": "c9b2869220ef682f5de1a6fbc9db64929bffc539",
+  "host_proof_obligations": {
+    "gap1_key_soundness_metamorphic_gate": {
+      "collisions": [],
+      "distinct_cases_tested": 16,
+      "envelope_and_dict_order_invariance_ok": true,
+      "fail_closed_reasons": [
+        "BYPASS_UNSERIALIZABLE_INPUT:opaque_object:app.kernel.crystallis.host_obligations.run_key_soundness_metamorphic_gate.<locals>._Opaque",
+        "BYPASS_UNSERIALIZABLE_INPUT:opaque_object:builtins.function",
+        "BYPASS_UNSERIALIZABLE_INPUT:non_finite_float:nan"
+      ],
+      "gate": "KEY_SOUNDNESS_METAMORPHIC_GATE",
+      "opaque_and_nan_fail_closed_ok": true,
+      "passed": true
+    },
+    "gap2_event_chain_entries": 80,
+    "gap2_event_chain_reason": "EVENT_CHAIN_VERIFIED",
+    "gap2_event_chain_verified": true,
+    "gap2_host_state_seal": {
+      "generation": 41,
+      "global_enabled": true,
+      "ledger_chain_head": "d200695369db51d76d8e2dd3765bb18ebf64f5481ef2dc64d912dccb03c1aacb",
+      "lib_on_disk_sha256": "8232f6a5479eca621c3877ec381edbe8715588ec70269184637dae9a07de9c90",
+      "loaded_abi_version": 1,
+      "loaded_lib_sha256": "8232f6a5479eca621c3877ec381edbe8715588ec70269184637dae9a07de9c90",
+      "per_plane_flags": {
+        "commons": true,
+        "execute": true,
+        "gateway": true,
+        "interceptor": true,
+        "ledger": true,
+        "native": true
+      },
+      "plane_bitmask_6": 63,
+      "policy_epoch": 1,
+      "seal_sha256": "cfed6f967cb5fea7bcbe42f1b34435297071c8ca6d2a2a13ceb141a19773722d"
+    },
+    "gap3_float_reassociation_guard": "REJECT_FLOAT_NON_ASSOCIATIVE",
+    "gap3_provenance_epsilon_verified": true,
+    "gap3_provenance_reason": "EMPIRICAL_EPSILON_VERIFIED",
+    "gap3_provenance_summary": {
+      "avg_residual_ppm": 109040.09,
+      "calibrated_entries": 408,
+      "cold_prior_entries": 2,
+      "entries": 410,
+      "epsilon_bound_ppm": 500000.0,
+      "max_residual_ppm": 970629.9,
+      "median_abs_residual_ns": 21862,
+      "median_residual_ppm": 68042.33,
+      "min_calibrated_samples": 5,
+      "p95_abs_residual_ns": 167576,
+      "p95_residual_ppm": 363254.7,
+      "theorem_f_certified": true
+    }
+  },
+  "identitas_praecalculata_vs_native_c11": {
+    "empirical_n_min_95lcb_vs_native_c11": 5,
+    "mismatches": 0,
+    "paired_crossover_curve_vs_native_c11": [
+      {
+        "N": 1,
+        "net_saving_lcb95_ns": -4246995.6,
+        "net_saving_median_ns": -3987863,
+        "praecalculata_wired_median_ns": 6906817,
+        "raw_native_c11_median_ns": 2947548,
+        "wins_95lcb": false
+      },
+      {
+        "N": 2,
+        "net_saving_lcb95_ns": -4497053.4,
+        "net_saving_median_ns": -3886561,
+        "praecalculata_wired_median_ns": 9794201,
+        "raw_native_c11_median_ns": 5988523,
+        "wins_95lcb": false
+      },
+      {
+        "N": 3,
+        "net_saving_lcb95_ns": -3756086.6,
+        "net_saving_median_ns": -2484693,
+        "praecalculata_wired_median_ns": 11635218,
+        "raw_native_c11_median_ns": 9150525,
+        "wins_95lcb": false
+      },
+      {
+        "N": 5,
+        "net_saving_lcb95_ns": 301978.3,
+        "net_saving_median_ns": 917812,
+        "praecalculata_wired_median_ns": 13759370,
+        "raw_native_c11_median_ns": 14533733,
+        "wins_95lcb": true
+      },
+      {
+        "N": 10,
+        "net_saving_lcb95_ns": 7145236.5,
+        "net_saving_median_ns": 10556129,
+        "praecalculata_wired_median_ns": 18426828,
+        "raw_native_c11_median_ns": 29209855,
+        "wins_95lcb": true
+      },
+      {
+        "N": 20,
+        "net_saving_lcb95_ns": 31236988.1,
+        "net_saving_median_ns": 32449465,
+        "praecalculata_wired_median_ns": 25731285,
+        "raw_native_c11_median_ns": 58319783,
+        "wins_95lcb": true
+      }
+    ],
+    "raw_native_c11_median_ns": 2937980,
+    "warm_reuse_praecalculata_median_ns": 804159,
+    "warm_reuse_raw_hash_median_ns": 3498247,
+    "workload": "OP_INT64_DOT_BLOCK 8192x64 (4 MiB payload) via libcrystallis.so"
+  },
+  "kill_switch": "CRYSTALLIS_ENABLED=0 (plus per-plane CRYSTALLIS_PLANE_<PLANE>_ENABLED=0)",
+  "mismatches": 0,
+  "money_microusd": null,
+  "overall_status": "UNIVERSAL_BEAST_ECONOMIC_REUSE_PROVEN",
+  "paired_crossover_curve": [
+    {
+      "N": 1,
+      "baseline_median_ns": 6173341,
+      "net_saving_lcb95_ns": -4314882.6,
+      "net_saving_median_ns": -1752591,
+      "wins_95lcb": false,
+      "wired_crystallis_median_ns": 7869315,
+      "worst_loss_ns": -5178102
+    },
+    {
+      "N": 2,
+      "baseline_median_ns": 11930086,
+      "net_saving_lcb95_ns": 486065.6,
+      "net_saving_median_ns": 1134104,
+      "wins_95lcb": true,
+      "wired_crystallis_median_ns": 10918394,
+      "worst_loss_ns": 532555
+    },
+    {
+      "N": 3,
+      "baseline_median_ns": 17937252,
+      "net_saving_lcb95_ns": 4265673.0,
+      "net_saving_median_ns": 5730654,
+      "wins_95lcb": true,
+      "wired_crystallis_median_ns": 12180028,
+      "worst_loss_ns": 4038969
+    },
+    {
+      "N": 5,
+      "baseline_median_ns": 30220595,
+      "net_saving_lcb95_ns": 14827789.4,
+      "net_saving_median_ns": 15771520,
+      "wins_95lcb": true,
+      "wired_crystallis_median_ns": 14663789,
+      "worst_loss_ns": 14869638
+    },
+    {
+      "N": 10,
+      "baseline_median_ns": 59870622,
+      "net_saving_lcb95_ns": 36266269.4,
+      "net_saving_median_ns": 39687388,
+      "wins_95lcb": true,
+      "wired_crystallis_median_ns": 20011570,
+      "worst_loss_ns": 35306322
+    },
+    {
+      "N": 20,
+      "baseline_median_ns": 121930198,
+      "net_saving_lcb95_ns": 85122531.9,
+      "net_saving_median_ns": 87347635,
+      "wins_95lcb": true,
+      "wired_crystallis_median_ns": 33064306,
+      "worst_loss_ns": 85555029
+    },
+    {
+      "N": 30,
+      "baseline_median_ns": 185591932,
+      "net_saving_lcb95_ns": 125364617.9,
+      "net_saving_median_ns": 139822646,
+      "wins_95lcb": true,
+      "wired_crystallis_median_ns": 44515918,
+      "worst_loss_ns": 125947757
+    }
+  ],
+  "r3_executor_displacement_audit": {
+    "executor_cold_ns": 5669960,
+    "executor_displacement_speedup": 4.3,
+    "executor_warm_displacement_median_ns": 1318281,
+    "native_evaluate_bit_exact": true,
+    "scenarios": {
+      "approval_requirement": true,
+      "changed_computational_input": true,
+      "cold_computation": true,
+      "external_side_effects": true,
+      "generation_invalidation": true,
+      "global_rollback": true,
+      "governance_denial": true,
+      "plane_disable": true,
+      "policy_epoch_invalidation": true,
+      "repeat_changed_input": true,
+      "revocation": true,
+      "warm_reuse": true
+    },
+    "scenarios_passed": 12,
+    "scenarios_total": 12,
+    "total_native_evaluate_calls": 1,
+    "warm_python_schema_calls": 0
+  },
+  "schema_version": "crystallis_universal_beast_dossier_v1",
+  "timings_ns": {
+    "baseline_single_compute_median": 6046041,
+    "cold_admission_median": 7489137,
+    "cross_restart_reuse_ns": 376140,
+    "warm_reuse_median": 1020026,
+    "warm_reuse_p95": 1819697,
+    "warm_reuse_p99": 2185598
+  },
+  "wired_planes": [
+    "execute",
+    "gateway",
+    "ledger",
+    "interceptor",
+    "commons"
+  ]
+}
